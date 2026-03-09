@@ -1,0 +1,203 @@
+,Department,Terms offered,Number of classes
+0,Anthropology,Autumn,32
+1,Anthropology,Spring,52
+2,Anthropology,Summer,3
+3,Anthropology,Winter,46
+4,Archaeology,Spring,1
+5,Art History,Autumn,24
+6,Art History,Spring,31
+7,Art History,Summer,1
+8,Art History,Winter,32
+9,Astrophysics,Autumn,11
+10,Astrophysics,Spring,16
+11,Astrophysics,Summer,5
+12,Astrophysics,Winter,12
+13,Biological Sciences,Autumn,42
+14,Biological Sciences,Spring,62
+15,Biological Sciences,Summer,8
+16,Biological Sciences,Winter,43
+17,Chemistry,Autumn,20
+18,Chemistry,Spring,20
+19,Chemistry,Summer,3
+20,Chemistry,Winter,20
+21,Cinema and Media Studies,Autumn,37
+22,Cinema and Media Studies,Spring,38
+23,Cinema and Media Studies,Summer,1
+24,Cinema and Media Studies,Winter,43
+25,Classical Studies,Autumn,32
+26,Classical Studies,Spring,39
+27,Classical Studies,Summer,4
+28,Classical Studies,Winter,32
+29,Climate and Sustainable Growth,Autumn,8
+30,Climate and Sustainable Growth,Spring,6
+31,Climate and Sustainable Growth,Summer,1
+32,Climate and Sustainable Growth,Winter,7
+33,Cognitive Science,Autumn,15
+34,Cognitive Science,Spring,14
+35,Cognitive Science,Winter,16
+36,Comparative Human Development,Autumn,24
+37,Comparative Human Development,Spring,28
+38,Comparative Human Development,Summer,2
+39,Comparative Human Development,Winter,26
+40,Comparative Literature,Autumn,25
+41,Comparative Literature,Spring,30
+42,Comparative Literature,Winter,20
+43,Computer Science,Autumn,2
+44,Computer Science,Spring,2
+45,Computer Science,Summer,1
+46,Computer Science,Winter,2
+47,Creative Writing,Autumn,17
+48,Creative Writing,Spring,22
+49,Creative Writing,Summer,1
+50,Creative Writing,Winter,23
+51,Data Science,Autumn,14
+52,Data Science,Spring,15
+53,Data Science,Summer,1
+54,Data Science,Winter,16
+55,East Asian Languages and Civilizations,Autumn,44
+56,East Asian Languages and Civilizations,Spring,56
+57,East Asian Languages and Civilizations,Summer,6
+58,East Asian Languages and Civilizations,Winter,43
+59,Economics,Autumn,74
+60,Economics,Spring,82
+61,Economics,Summer,20
+62,Economics,Winter,88
+63,English Language and Literature,Autumn,46
+64,English Language and Literature,Spring,63
+65,English Language and Literature,Summer,1
+66,English Language and Literature,Winter,49
+67,"Environment, Geography, and Urbanization",Autumn,39
+68,"Environment, Geography, and Urbanization",Spring,48
+69,"Environment, Geography, and Urbanization",Summer,5
+70,"Environment, Geography, and Urbanization",Winter,39
+71,Environmental Science,Autumn,12
+72,Environmental Science,Spring,8
+73,Environmental Science,Summer,2
+74,Environmental Science,Winter,1
+75,Fundamentals: Issues and Texts,Autumn,39
+76,Fundamentals: Issues and Texts,Spring,29
+77,Fundamentals: Issues and Texts,Summer,3
+78,Fundamentals: Issues and Texts,Winter,36
+79,Gender and Sexuality Studies,Autumn,56
+80,Gender and Sexuality Studies,Spring,47
+81,Gender and Sexuality Studies,Summer,3
+82,Gender and Sexuality Studies,Winter,56
+83,Geophysical Sciences,Autumn,17
+84,Geophysical Sciences,Spring,14
+85,Geophysical Sciences,Summer,1
+86,Geophysical Sciences,Winter,13
+87,Germanic Studies,Autumn,20
+88,Germanic Studies,Spring,17
+89,Germanic Studies,Summer,2
+90,Germanic Studies,Winter,15
+91,Global Studies,Autumn,26
+92,Global Studies,Spring,45
+93,Global Studies,Summer,1
+94,Global Studies,Winter,29
+95,History,Autumn,63
+96,History,Spring,84
+97,History,Summer,4
+98,History,Winter,88
+99,"History, Philosophy, and Social Studies of Science and Medicine",Autumn,23
+100,"History, Philosophy, and Social Studies of Science and Medicine",Spring,38
+101,"History, Philosophy, and Social Studies of Science and Medicine",Summer,1
+102,"History, Philosophy, and Social Studies of Science and Medicine",Winter,31
+103,Human Rights,Autumn,31
+104,Human Rights,Spring,31
+105,Human Rights,Summer,1
+106,Human Rights,Winter,29
+107,Inquiry and Research in the Humanities,Spring,3
+108,Inquiry and Research in the Humanities,Winter,5
+109,Jewish Studies,Autumn,21
+110,Jewish Studies,Spring,21
+111,Jewish Studies,Winter,16
+112,Latin American and Caribbean Studies,Autumn,18
+113,Latin American and Caribbean Studies,Spring,28
+114,Latin American and Caribbean Studies,Summer,2
+115,Latin American and Caribbean Studies,Winter,29
+116,"Law, Letters, and Society",Autumn,23
+117,"Law, Letters, and Society",Spring,19
+118,"Law, Letters, and Society",Summer,6
+119,"Law, Letters, and Society",Winter,22
+120,Linguistics,Autumn,26
+121,Linguistics,Spring,33
+122,Linguistics,Summer,1
+123,Linguistics,Winter,32
+124,Mathematics,Autumn,36
+125,Mathematics,Spring,31
+126,Mathematics,Winter,35
+127,Media Arts and Design,Autumn,66
+128,Media Arts and Design,Spring,91
+129,Media Arts and Design,Summer,3
+130,Media Arts and Design,Winter,82
+131,Medieval Studies,Autumn,21
+132,Medieval Studies,Spring,17
+133,Medieval Studies,Summer,2
+134,Medieval Studies,Winter,21
+135,Middle Eastern Studies,Autumn,69
+136,Middle Eastern Studies,Spring,72
+137,Middle Eastern Studies,Summer,4
+138,Middle Eastern Studies,Winter,75
+139,Molecular Engineering,Autumn,18
+140,Molecular Engineering,Spring,17
+141,Molecular Engineering,Winter,26
+142,Music,Autumn,41
+143,Music,Spring,47
+144,Music,Winter,43
+145,Neuroscience,Autumn,20
+146,Neuroscience,Spring,26
+147,Neuroscience,Summer,4
+148,Neuroscience,Winter,17
+149,Philosophy,Autumn,23
+150,Philosophy,Spring,24
+151,Philosophy,Summer,3
+152,Philosophy,Winter,22
+153,Physics,Autumn,12
+154,Physics,Spring,11
+155,Physics,Summer,1
+156,Physics,Winter,11
+157,Political Science,Autumn,32
+158,Political Science,Spring,31
+159,Political Science,Summer,3
+160,Political Science,Winter,49
+161,Psychology,Autumn,20
+162,Psychology,Spring,27
+163,Psychology,Summer,2
+164,Psychology,Winter,22
+165,Public Policy Studies,Autumn,36
+166,Public Policy Studies,Spring,40
+167,Public Policy Studies,Winter,31
+168,"Race, Diaspora, and Indigeneity",Autumn,41
+169,"Race, Diaspora, and Indigeneity",Spring,54
+170,"Race, Diaspora, and Indigeneity",Summer,1
+171,"Race, Diaspora, and Indigeneity",Winter,46
+172,Religious Studies,Autumn,32
+173,Religious Studies,Spring,39
+174,Religious Studies,Summer,2
+175,Religious Studies,Winter,38
+176,Romance Languages and Literatures,Autumn,51
+177,Romance Languages and Literatures,Spring,62
+178,Romance Languages and Literatures,Summer,1
+179,Romance Languages and Literatures,Winter,67
+180,Russian and East European Studies,Autumn,39
+181,Russian and East European Studies,Spring,54
+182,Russian and East European Studies,Winter,54
+183,Sociology,Autumn,9
+184,Sociology,Spring,15
+185,Sociology,Summer,1
+186,Sociology,Winter,11
+187,South Asian Languages and Civilizations,Autumn,39
+188,South Asian Languages and Civilizations,Spring,50
+189,South Asian Languages and Civilizations,Winter,41
+190,Statistics,Autumn,13
+191,Statistics,Spring,15
+192,Statistics,Summer,2
+193,Statistics,Winter,17
+194,Theater and Performance Studies,Autumn,26
+195,Theater and Performance Studies,Spring,20
+196,Theater and Performance Studies,Summer,2
+197,Theater and Performance Studies,Winter,26
+198,Visual Arts,Autumn,39
+199,Visual Arts,Spring,33
+200,Visual Arts,Summer,2
+201,Visual Arts,Winter,33
