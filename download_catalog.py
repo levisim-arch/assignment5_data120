@@ -4,24 +4,26 @@ import requests
 import re
 import time
 
+"""Scrapes course catalog data from UChicago's college catalog website."""
+
 # scrape html from source
 BASE_URL = "http://collegecatalog.uchicago.edu"
 response = requests.get(BASE_URL + "/thecollege/programsofstudy/")
 soup = BeautifulSoup(response.text, "html.parser")
 
 # finds and scrapes list of departments and their urls from the home page
-content = soup.find("div", id="content") or soup
+content = soup.find("div", id="content")
 dept_container = content.find("p", class_="noindent")
 department_list = []
 
 for a in dept_container.find_all("a", href=True):
     href = a["href"]
     if not href.startswith("http"):
-        href = "http://collegecatalog.uchicago.edu" + href
+        href = f"http://collegecatalog.uchicago.edu{href}"
     department_list.append((a.get_text(strip=True), href))
 
 # intializes list to fill with scraped data
-cataloglist = []
+CATALOG_LIST = []
 
 # finds courseblocks in each major's html
 for dept_name, dept_url in department_list:
@@ -66,13 +68,13 @@ for dept_name, dept_url in department_list:
         equiv = re.search(r"Equivalent Course\(s\):\s*(.+?)(?=Instructor|Terms Offered:|Note|Prerequisite|$)", detail, re.DOTALL)
         equiv = equiv.group(1).strip() if equiv else None
 
-        cataloglist.append([dept_name, course_name, course_num, desc, terms, equiv, prereq, instructor])
+        CATALOG_LIST.append([dept_name, course_name, course_num, desc, terms, equiv, prereq, instructor])
 
     # rate limiting
     time.sleep(3)
 
 #saving to dataframe and csv
-catalog = pd.DataFrame(cataloglist, columns = ["Department", "Course Name", "Course Number", "Description", "Terms offered", 
+catalog = pd.DataFrame(CATALOG_LIST, columns = ["Department", "Course Name", "Course Number", "Description", "Terms offered", 
                                   "Equivalent courses", "Prerequisites", "Instructor(s)"])
 
 catalog.to_csv("catalog.csv")
